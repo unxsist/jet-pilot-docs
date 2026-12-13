@@ -50,7 +50,7 @@ export const faqs = [
   },
   {
     q: "Does JET Pilot collect any data?",
-    a: `No. There is no account, no analytics and no telemetry in the app. It talks to your clusters, and to the cloud accounts you connect, with your own credentials. Besides that it only checks for updates, reads a small announcements file from this site, contacts Open VSX while you browse the theme gallery, talks to Artifact Hub and your Helm repositories when you look for or install charts, and downloads kubectl, Helm or kubelogin from their official sources when you ask it to. The update server counts how many update checks it gets each day and keeps nothing else. The data behind the Health page’s upgrade checks ships with each release, and the changes JET Pilot records stay on your computer.`,
+    a: `No. There is no account, no analytics and no telemetry in the app. It talks to your clusters, and to the cloud accounts you connect, with your own credentials. Besides that it only checks for updates, reads a small announcements file from this site, contacts Open VSX while you browse the theme gallery, talks to Artifact Hub and your Helm repositories when you look for or install charts, and downloads kubectl, Helm or kubelogin from their official sources when you ask it to. The update server counts how many update checks it gets each day and keeps nothing else. The data behind the Health page’s upgrade checks ships with each release, and the changes JET Pilot records stay on your computer. <a href="/privacy/">The privacy page</a> has the details.`,
   },
   {
     q: "Does Ask AI send my cluster data anywhere?",

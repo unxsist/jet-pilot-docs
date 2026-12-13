@@ -24,6 +24,7 @@ const columns = computed(() => [
       { label: "Releases", href: RELEASES_URL },
       { label: "Issues", href: `${REPO_URL}/issues` },
       { label: "MIT licence", href: `${REPO_URL}/blob/main/LICENSE` },
+      { label: "Privacy", href: "/privacy/" },
     ],
   },
 ]);
